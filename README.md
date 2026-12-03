@@ -16,8 +16,4 @@ java portfolio/FulfillmentReplay.java
 
 - [查看核心源码 · FulfillmentReplay.java](portfolio/FulfillmentReplay.java)
 - [mall 业务实现](mall-portal/src/main/java/com/macro/mall/portal/service/impl/OmsPortalOrderServiceImpl.java)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-mall 提供订单、商品与库存服务。 [mall 固定版本](https://github.com/macrozheng/mall/tree/dcaa93b3150352e5044708d7211b5bed0af4509f) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](portfolio/README.md) · [mall 工程文档](README.upstream.md)
